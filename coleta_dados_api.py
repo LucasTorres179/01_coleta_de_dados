@@ -4,7 +4,7 @@ import requests
 
 def enviar_arquivo():
     # Caminho do arquivo para upload
-    caminho = 'C:\Users\geova\Pictures\RPG\123.txt'
+    caminho = 'caminho/para/seu/arquivo.txt'
 
 
     # Enviar arquivo
